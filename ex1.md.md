@@ -37,3 +37,41 @@ for i in range(0, len(unknowns)):
     print('%s = %f' %(unknowns[i], variables[i].solution_value()))
 
 ```
+```
+max_val = 0
+
+a = 0
+b = 0
+c = 0
+d = 0
+e = 0
+
+# Loop through all possible values of a
+for i in range(251):
+    # Loop through all possible values of b
+    for j in range(251):
+        # Loop through all possible values of c
+        for k in range(251):
+            # Loop through all possible values of d
+            for l in range(251):
+                # Loop through all possible values of e
+                for m in range(251):
+                    if 5*i + 7*j + 9*k + 2*l + 1*m <= 250 and 18*i + 4*j - 9*k + 10*l + 12*m <= 285 and 4*i + 7*j + 3*k + 8*l + 5*m <= 211 and 5*i + 13*j + 16*k + 3*l - 7*m <= 315:
+                        
+                        val = 7*i + 8*j + 2*k + 9*l + 6*m
+                        if val > max_val:
+                            max_val = val
+                            a = i
+                            b = j
+                            c = k
+                            d = l
+                            e = m
+
+# Print the maximum value and the values of a, b, c, d, and e
+print("Maximum value:", max_val)
+print("a:", a)
+print("b:", b)
+print("c:", c)
+print("d:", d)
+print("e:", e)
+```
