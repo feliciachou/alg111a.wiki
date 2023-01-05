@@ -1,5 +1,5 @@
 Machine learning is a field of computer science that focuses on the development of algorithms and statistical models that can learn from and make predictions on data. Machine learning algorithms are able to automatically improve their performance by learning from the data they are given, without the need for explicit programming.
-![1](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.fsm.ac.in%2Fblog%2Fan-introduction-to-machine-learning-its-importance-types-and-applications%2F&psig=AOvVaw3TSkJidv-0e5DXP9BIdRUf&ust=1672997880963000&source=images&cd=vfe&ved=0CBAQjRxqFwoTCNihvfWQsPwCFQAAAAAdAAAAABAE)
+![1](https://www.fsm.ac.in/blog/wp-content/uploads/2022/08/ml-e1610553826718.jpg)
 There are many different algorithms that can be used for machine learning, and the specific algorithm that is best suited for a given task will depend on the nature of the data and the goals of the machine learning model. Some common types of machine learning algorithms include:
 
 Supervised learning algorithms: These algorithms are trained on labeled data, where the desired output is provided for each example in the training set. Examples include linear regression, logistic regression, and support vector machines.
@@ -13,8 +13,9 @@ Deep learning algorithms: These algorithms are inspired by the structure and fun
 Machine learning has many practical applications, including image and speech recognition, natural language processing, and recommendation systems. It is also used in areas such as healthcare, finance, and marketing to analyze and make predictions based on large amounts of data.
 
 Some popular machine learning frameworks and libraries include TensorFlow, scikit-learn, and PyTorch. These tools provide a variety of functions and algorithms that can be used to build and train machine learning models.
-![2](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.spiceworks.com%2Ftech%2Fartificial-intelligence%2Farticles%2Fwhat-is-ml%2F&psig=AOvVaw3TSkJidv-0e5DXP9BIdRUf&ust=1672997880963000&source=images&cd=vfe&ved=0CBAQjRxqFwoTCNihvfWQsPwCFQAAAAAdAAAAABAc)
-![3](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.wordstream.com%2Fblog%2Fws%2F2017%2F07%2F28%2Fmachine-learning-applications&psig=AOvVaw3TSkJidv-0e5DXP9BIdRUf&ust=1672997880963000&source=images&cd=vfe&ved=0CBAQjRxqFwoTCNihvfWQsPwCFQAAAAAdAAAAABAS)
+
+![2](https://pimages.toolbox.com/wp-content/uploads/2022/04/04094802/4-12-1.png)
+![3](https://www.wordstream.com/wp-content/uploads/2021/07/machine-learning.png)
 ``` python
 import numpy as np
 
