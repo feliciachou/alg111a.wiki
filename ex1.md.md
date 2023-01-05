@@ -37,8 +37,9 @@ for i in range(0, len(unknowns)):
     print('%s = %f' %(unknowns[i], variables[i].solution_value()))
 
 ```
-```
-max_val = 0
+``` python
+
+max_val = 0 
 
 a = 0
 b = 0
