@@ -50,4 +50,43 @@ function nearest_neighbor(cities):
   return tour
 
 ```
+```
+Integer programming is a type of optimization problem in which the variables are required to take on integer values. It can be used to solve the bottleneck traveling salesman problem (BTSP) by formulating the problem as a mixed-integer linear program (MILP).
+
+Here is a general outline of how this can be done:
+
+Define a binary variable x[i,j] for each pair of cities i, j such that x[i,j] = 1 if city j is visited immediately after city i, and x[i,j] = 0 otherwise.
+
+Define a continuous variable d[i,j] for each pair of cities i, j such that d[i,j] is equal to the distance between cities i and j.
+
+The objective is to minimize the maximum value of d[i,j] subject to the constraints:
+
+For all cities i, the constraint Σj x[i,j] = 1 ensures that each city is visited exactly once.
+
+For all cities i, the constraint Σj x[i,j] ≤ 1 ensures that each city is visited at most once.
+
+For all cities i, the constraint Σj x[i,j] ≥ 1 ensures that each city is visited at least once.
+
+For all pairs of cities i, j, the constraint x[i,j] ≤ x[j,i] ensures that the direction of travel is consistent.
+
+The variables x[i,j] and d[i,j] are related by the constraint d[i,j] ≤ M(1 - x[i,j]), where M is a large constant. This ensures that d[i,j] is only considered if x[i,j] = 1.
+
+Solve the MILP to find the optimal solution.
+I hope this helps! Let me know if you have any questions or if you would like more details on how to implement this approach.
+```
+
+```
+A hybrid approach to solving the bottleneck traveling salesman problem (BTSP) combines the strengths of both heuristic and exact methods. Heuristic methods, such as the nearest neighbor algorithm, are generally fast and able to find good solutions quickly, but they are not guaranteed to find the optimal solution. Exact methods, such as integer programming and branch and bound, are able to guarantee an optimal solution, but can be much more computationally intensive and may not scale well to very large instances of the problem.
+
+One way to combine these approaches is to use a heuristic method to find a good initial solution, which is then refined using an exact method to find the optimal solution. Here is a general outline of how this can be done:
+
+Use a heuristic method, such as the nearest neighbor algorithm, to find a good initial solution for the BTSP.
+
+Use an exact method, such as integer programming or branch and bound, to refine the initial solution and find the optimal solution.
+
+Return the optimal solution as the final answer.
+
+This approach can be useful when the exact method is too computationally intensive to be used on its own, but can still provide significant improvements to the initial solution found by the heuristic method.
+```
+我用 ChatGPT 產生後直接交，我看懂了，但沒有修改
 
