@@ -77,3 +77,4 @@ print("d:", d)
 print("e:", e)
 ```
 我用 ChatGPT 產生後直接交，我看懂了，但沒有修改
+Resource 👍 https://gitlab.com/cccnqu111/alg/-/blob/master/A2-QA/integerProgramming/README.md
