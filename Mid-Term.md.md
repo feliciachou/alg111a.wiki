@@ -90,3 +90,4 @@ This approach can be useful when the exact method is too computationally intensi
 ```
 我用 ChatGPT 產生後直接交，我看懂了，但沒有修改
 
+Resource : https://en.wikipedia.org/wiki/List_of_NP-complete_problems
