@@ -1,4 +1,4 @@
-``python
+```python
 from ortools.linear_solver import pywraplp
 solver = pywraplp.Solver.CreateSolver('SCIP')
 
@@ -36,4 +36,4 @@ print('Objective value = ', obj.Value())
 for i in range(0, len(unknowns)):
     print('%s = %f' %(unknowns[i], variables[i].solution_value()))
 
-``
+```
